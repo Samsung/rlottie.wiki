@@ -1,6 +1,6 @@
-Hello,<br>
+Hello everyone.<br>
 <br>
-I think this is the first official announcement at an open stage.<br>
+So, this is the first official announcement on the public stage.<br>
 <br>
 In Oct, I'm gonna talk about this project at SDC(Samsung Developer Coneference) 2019. <br>
 If you have a plan to go this, just let me know.<br>
