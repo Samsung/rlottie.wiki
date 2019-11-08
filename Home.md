@@ -1,5 +1,7 @@
-**rlottie blog & articles:**
+**rlottie articles & videos:**
 * [rLottie: A platform independent library for Lottie Animation](https://hermet.pe.kr/143)
+* [How to use Lottie Animation](http://tizenappschool.org/tutorial/151/contents/1)
+* [rlottie: A New Approach to Motion Graphics UI](https://youtu.be/Q2c7Hj_Sa1o)
 
 **rlottie packaging list:**
 * [Ubuntu (Focal)](https://launchpad.net/ubuntu/focal/+source/rlottie)
