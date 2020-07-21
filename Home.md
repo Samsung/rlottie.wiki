@@ -1,6 +1,7 @@
 **rlottie articles & videos:**
 * [rLottie: A platform independent library for Lottie Animation](https://hermet.pe.kr/143)
 * [How to use Lottie Animation](http://tizenappschool.org/tutorial/151/contents/1)
+* [rlottie: Lottie Animation을 이용한 모션 그래픽스 활용사례](https://www.soscon.net/content/data/session/Day%201_1630_3.pdf)
 * [rlottie: A New Approach to Motion Graphics UI](https://youtu.be/Q2c7Hj_Sa1o)
 
 **rlottie packaging list:**
