@@ -12,5 +12,5 @@
 * [Fedora (30)](https://fedora.pkgs.org/30/fedora-updates-x86_64/rlottie-0-2.20190707git0a43020.fc30.x86_64.rpm.html)
 * [Gentoo](https://packages.gentoo.org/packages/media-libs/rlottie)
 
-**Android Support:**
-* [AXrLottie](https://github.com/Aghajari/AXrLottie#install-axrlottie)
+**Other platforms:**
+* [AXrLottie (Android)](https://github.com/Aghajari/AXrLottie#install-axrlottie)
