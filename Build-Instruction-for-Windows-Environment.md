@@ -252,7 +252,9 @@ Timeout:               0
 
 Full log written to /mnt/c/Users/rlottie.github.io/rlottie/build/meson-logs/testlog.txt
 ```
+
 <br />
+
 # [Rlottie.github.io](https://github.com/rlottie/rlottie.github.io)
 
 1. Setup the emscripten sdk environment - <a href="[https://emscripten.org/docs/getting_started/downloads.html](https://emscripten.org/docs/getting_started/downloads.html)">Follow Download and Install steps</a>
@@ -308,7 +310,9 @@ cp builddir_wasm/src/rlottie-wasm.* ../
 
 - If you get an error, make sure to erase `rlottie-wasm.js` and `rlottie-wasm.wasm` files from `[rlottie.github.io/](http://rlottie.github.io/)` location (folder directory)
 - Then re-type the command `cp builddir_wasm/src/rlottie-wasm.* ../`
+
 <br />
+
 ### Test
 
 1. Make sure to activate PATH and other environment variables in the current terminal
