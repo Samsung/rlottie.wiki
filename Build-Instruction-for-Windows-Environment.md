@@ -328,10 +328,12 @@ cp builddir_wasm/src/rlottie-wasm.* ../
 
 2. Move to **[rlottie.github.io](http://rlottie.github.io)** directory
 
-3. Edit `[test.sh](http://test.sh)` file
+3. Edit `test.sh` file
 
     ```json
     emrun --browser "absolute_path_to_your_browser" index.html
     ```
 
     - Type in absolute path to your browser
+4. If the above command doesn't work, type in the following command to the wsl: `emrun --no_browser index.html`
+
