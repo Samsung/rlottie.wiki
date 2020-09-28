@@ -89,7 +89,11 @@ make -j 2
 ```json
 sudo make install
 ```
+
+
 <br />
+
+
 ### Test
 
 1.  Configure to build test
@@ -255,7 +259,7 @@ Full log written to /mnt/c/Users/rlottie.github.io/rlottie/build/meson-logs/test
 
 <br />
 
-# [Rlottie.github.io](https://github.com/rlottie/rlottie.github.io)
+### [Rlottie.github.io](https://github.com/rlottie/rlottie.github.io)
 
 1. Setup the emscripten sdk environment - <a href="[https://emscripten.org/docs/getting_started/downloads.html](https://emscripten.org/docs/getting_started/downloads.html)">Follow Download and Install steps</a>
 
