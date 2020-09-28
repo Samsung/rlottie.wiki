@@ -1,3 +1,6 @@
+## Instruction
+This is a build instruction of RLottie and RLottie.github.io for Windows Environment.
+
 ## Rlottie
 
 **For Windows**
