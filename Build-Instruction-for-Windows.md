@@ -21,7 +21,7 @@ This is a build instruction of rlottie and rlottie.github.io for Windows Environ
 5.  Install Ubuntu from  <a href="[https://aka.ms/wslstore](https://aka.ms/wslstore)">Microsoft Store</a>
     - If installed, Ubuntu Terminal will be loaded.
     - Type in your username and password.
-    - Depending on the environment, it may take 5 to 10 minutes. (It it takes longer, re-install it)
+    - Depending on the environment, it may take 5 to 10 minutes. (If it takes longer, re-install it)
 6. At Windows Powershell, type in `wsl -l` and check if  the default system is Ubuntu
 
 7. Install the latest WSL2 Linux kernel
