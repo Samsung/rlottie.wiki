@@ -1,7 +1,7 @@
 ## Instruction
-This is a build instruction of RLottie and RLottie.github.io for Windows Environment.
+This is a build instruction of rlottie and rlottie.github.io for Windows Environment.
 <br />
-## Rlottie
+## rlottie
 
 **For Windows**
 
@@ -259,7 +259,7 @@ Full log written to /mnt/c/Users/rlottie.github.io/rlottie/build/meson-logs/test
 
 <br />
 
-### [Rlottie.github.io](https://github.com/rlottie/rlottie.github.io)
+### [rlottie.github.io](https://github.com/rlottie/rlottie.github.io)
 
 1. Setup the emscripten sdk environment - <a href="[https://emscripten.org/docs/getting_started/downloads.html](https://emscripten.org/docs/getting_started/downloads.html)">Follow Download and Install steps</a>
 
